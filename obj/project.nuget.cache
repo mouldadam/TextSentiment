@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "BC2JIHbASFc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mould\\OneDrive\\Organize\\Programming\\AzureAI\\TextSentiment\\TextSentiment.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mould\\.nuget\\packages\\azure.ai.textanalytics\\5.3.0\\azure.ai.textanalytics.5.3.0.nupkg.sha512",
+    "C:\\Users\\mould\\.nuget\\packages\\azure.core\\1.33.0\\azure.core.1.33.0.nupkg.sha512",
+    "C:\\Users\\mould\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\1.1.1\\microsoft.bcl.asyncinterfaces.1.1.1.nupkg.sha512",
+    "C:\\Users\\mould\\.nuget\\packages\\system.memory.data\\1.0.2\\system.memory.data.1.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
